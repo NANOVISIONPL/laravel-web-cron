@@ -1,6 +1,6 @@
 {
     "name": "nanovisionpl/laravel-web-cron",
-    "description": "Uruchamianie harmonogramu Laravel przez HTTP.",
+    "description": "Run the Laravel scheduler over HTTP.",
     "license": "MIT",
     "type": "library",
     "require": {
