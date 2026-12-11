@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'route' => '/cron',
     'authorizer' => null,
     'request_log_attribute' => 'log_request_id',
     'compatibility_cookie' => [

@@ -14,6 +14,8 @@ final class WebCronServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+        $this->loadRoutesFrom(__DIR__ . '/../routes/web-cron.php');
+
         $this->app['events']->listen(ScheduledTaskStarting::class, static function (): void {
             $request = request();
 
