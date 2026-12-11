@@ -14,12 +14,9 @@ final class CronController
 {
     public function __invoke(Request $request): Response
     {
-        $authorizer = config('laravel-web-cron.authorizer');
-        abort_unless(is_string($authorizer) && is_subclass_of($authorizer, RunAuthorizer::class), 404);
-
         $cookie = config('laravel-web-cron.compatibility_cookie');
         $provided = $_COOKIE[$cookie['name']] ?? null;
-        abort_unless(is_string($provided) && $provided === $cookie['value'] && app($authorizer)->allows($request), 404);
+        abort_unless(is_string($provided) && $provided === $cookie['value'], 404);
 
         $filter = $request->has('filter') ? ($request->input('filter') ?? '') : null;
         abort_unless($filter === null || is_string($filter), 400);
