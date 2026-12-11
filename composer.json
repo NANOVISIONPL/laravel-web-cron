@@ -6,7 +6,7 @@
     "require": {
         "php": "^8.3",
         "laravel/framework": "^13.0",
-        "nanovisionpl/signed-cache": "^1.0 || dev-main"
+        "nanovisionpl/signed-cache": "dev-main"
     },
     "autoload": {
         "psr-4": {
