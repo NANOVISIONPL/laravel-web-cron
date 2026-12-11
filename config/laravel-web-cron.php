@@ -9,7 +9,7 @@ return [
         'value' => 'cron',
     ],
     'report_cookie' => [
-        'name' => 'adminTools',
+        'name' => env('ADMIN_TOOLS_COOKIE_NAME', 'adminTools'),
         'max_age_seconds' => 48 * 3600,
     ],
 ];
