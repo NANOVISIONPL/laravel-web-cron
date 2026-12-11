@@ -1,6 +1,7 @@
 <?php
 
 return [
+    'enabled' => env('USE_WEB_CRON', false) === true,
     'route' => '/cron',
     'request_log_attribute' => 'log_request_id',
     'compatibility_cookie' => [
